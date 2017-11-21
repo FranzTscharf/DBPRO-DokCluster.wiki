@@ -1,4 +1,3 @@
-Definition:
 Zotero ist ein kostenloses, einfach zu bedienendes Werkzeug zum wissenschaftlichen Arbeiten, das dabei hilft, Quellen zu sammeln, zu organisieren, zu zitieren und zu teilen. Gerade beim Verfassen von Seminar- und Abschlussarbeiten hilft Zotero, um bibliographische Informationen zu sammeln und diese effizient einzusetzen.
 
 Eigenschaften von Zotero:
@@ -11,7 +10,6 @@ Eigenschaften von Zotero:
 * Literaturverwaltung im Team
 * Viele Programmerweiterungen
 
-Empfohlene Einstellungen für Zotero:
 Für das Literaturmanagementsystem Zotero sollte zusätzlich in den Einstellungen die Option der PDF-Indizierung gewählt werden. Dadurch die Auswahl kann Zotero auch PDF Dokumenten analysieren und durchsuchen.
 
 
