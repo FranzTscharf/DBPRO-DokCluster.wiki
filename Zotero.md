@@ -16,5 +16,4 @@ Für das Literaturmanagementsystem Zotero sollte zusätzlich in den Einstellunge
 
 
 Quellen:
-Zotero - Universität Passau
-https://www.zotero.org/support/de/quick_start_guide
+Zotero - Universität Passau, https://www.zotero.org/support/de/quick_start_guide
