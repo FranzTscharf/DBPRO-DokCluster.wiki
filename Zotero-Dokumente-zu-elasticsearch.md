@@ -1,4 +1,4 @@
-Um die Zotero Dokumenten Bibliothek von elasticsearch indexieren zu können muss in der Zotero Connector GUI die Bibliothek als CSL JSON exportiert werden. Dafür wählen wir Datei -> Bibliothek Exportieren... -> Format:CSL JSON. Im nächsten Schritt muss die Datei zu einem data binary JSON Format Konvertiert werden. Dafür verwenden wir das json-to-es-bulk Plugin von mradamlacey um die Datei anschließend durch ein bulk post Request an die elasticsearch API zu senden.
+Um die Zotero Dokumenten Bibliothek von elasticsearch indexieren zu können muss in der Zotero Connector GUI die Bibliothek als CSL JSON exportiert werden. Dafür wählen wir Datei -> Bibliothek Exportieren... -> Format:CSL JSON. Im nächsten Schritt muss die Datei zu einem data binary JSON Format Konvertiert werden. Dafür verwenden wir das json-to-es-bulk Tool von mradamlacey um die Datei anschließend durch ein bulk post Request an die elasticsearch API zu senden.
 
 Json Datei Konvertieren durch json-to-es-bulk.
 ```
