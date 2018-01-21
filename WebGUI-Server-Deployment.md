@@ -1,1 +1,0 @@
-Der Webserver für die Graphische Darstellung und Persistenz von Daten. 
